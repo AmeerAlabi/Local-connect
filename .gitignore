@@ -1,0 +1,17 @@
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+
+# Firebase
+firebase-service-account.json
+**/firebase-service-account.json
+
+# Secrets
+*.key
+*.pem
+
+# Backend specific
+localconnect-backend/.env
+localconnect-backend/firebase-service-account.json
